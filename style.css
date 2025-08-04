@@ -1,0 +1,99 @@
+body {
+  font-family: "Montserrat";
+  font-size: 14px;
+  background: linear-gradient(138deg,rgba(9, 53, 51, 1) 0%, rgba(75, 143, 140, 1) 50%, rgba(201, 164, 99, 1) 100%);
+  color: black;
+  line-height: normal;
+  text-align: center;
+}
+
+h1 {
+  font-family: "Josefin Sans";
+  font-size: 24px;
+  color: #093533;
+  line-height: 150%;
+}
+
+h2 {
+  font-family: "Josefin Sans";
+  color: #093533;
+  line-height: 100%;
+}
+
+h3 {
+  color: #4B8F8C;
+}
+
+a {
+  color: #4B8F8C;
+  font-weight: 600;
+}
+
+a:hover {
+  color: #c49859;
+}
+
+.container {
+  width: 500px;
+  margin: 0 auto;
+}
+
+.card {
+  background-color: #e1ded5;
+  padding: 30px;
+  border-radius: 4px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, .1);
+  margin: 10px;
+}
+
+.list-inline > li {
+  display: inline-block;
+  padding: 0px 5px;
+  font-size: 35px;
+}
+
+.list-inline {
+  list-style: none;
+  padding-left: 0px;
+}
+
+/* HTML: <img class="wavy-box" src="" alt=""> */
+.wavy-box {
+  --s: 20px;  /* control the size of the wave */
+  --w: 360px; /* preferred  width */
+
+  width: round(var(--w),4*var(--s));
+  aspect-ratio: 1;
+  padding: var(--s);
+  border: var(--s) solid #0000;
+  box-sizing: border-box;
+  background: #093533;
+  border-radius: calc(3.5*var(--s)); /* for the image */
+  mask:
+    radial-gradient(calc(sqrt(2)*var(--s)),#000 calc(100% - 1px),#0000),
+    conic-gradient(#000 0 0) content-box,
+    radial-gradient(calc(sqrt(2)*var(--s)),#0000 100%,#000 calc(100% + 1px))
+     var(--s) var(--s) padding-box;
+  mask-size: calc(var(--s)*4) calc(var(--s)*4);
+}
+
+@media (max-width: 960px) {
+  /* For a screen < 960px, this CSS will be read */
+  .container {
+    width: 700px;
+  }
+}
+
+@media (max-width: 720px) {
+  /* For a screen < 720px, this CSS will be read */
+  .container {
+    width: 500px;
+  }
+}
+
+@media (max-width: 540px) {
+  /* For a screen < 540px, this CSS will be read */
+  .container {
+    width: 300px;
+  }
+}
